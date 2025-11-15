@@ -757,7 +757,7 @@ def get_main_menu_keyboard():
             KeyboardButton(text="YouTube", web_app=WebAppInfo(url="https://youtube.com"))
         ],
         [
-            KeyboardButton(text="Televizor Telegram", web_app=WebAppInfo(url="https://github.com/BepulTVUZ/box"))
+            KeyboardButton(text="Televizor Telegram", web_app=WebAppInfo(url="https://bepultvuz.github.io/BoxMeta/"))
         ],
         [
             KeyboardButton(text="Meta BOX 🎁")
@@ -1092,4 +1092,5 @@ async def main():
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
+
     asyncio.run(main())
