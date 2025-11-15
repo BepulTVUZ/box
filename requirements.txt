@@ -1,0 +1,10 @@
+aiogram==3.12.0
+g4f==0.3.0.0
+aiohttp==3.9.1
+python-telegram-bot==20.7
+logging
+asyncio
+datetime
+collections
+math
+urllib3
